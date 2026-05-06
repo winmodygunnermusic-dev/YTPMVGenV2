@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<YTPMVGenConfig>
+  <AudioAnalysis path="samples\note-matrix.csv" />
+  <VideoPool>
+    <Video path="C:\Media\ytpmv-source-01.mp4" />
+    <Video path="C:\Media\ytpmv-source-02.avi" />
+    <Video path="C:\Media\ytpmv-source-03.mov" />
+  </VideoPool>
+  <Preset path="presets\ClassicYTPMV.xml" />
+  <Transpose global="0">
+    <Channel index="0" semitones="0" />
+    <Channel index="1" semitones="12" />
+    <Channel index="2" semitones="-12" />
+  </Transpose>
+</YTPMVGenConfig>
+

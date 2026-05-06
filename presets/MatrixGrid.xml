@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<YTPMVPreset name="Matrix Grid">
+  <Timeline trackMode="MatrixGrid" visualization="true" />
+  <Mapping randomSeed="2202" randomAmount="0.20" durationWeight="0.25" pitchWeight="0.55" energyWeight="0.20" />
+  <Pitch safeMin="-7" safeMax="7" />
+  <Effects>
+    <Velocity enabled="true" minRate="0.90" maxRate="1.15" />
+    <Stutter enabled="false" probability="0" repeats="1" sliceSeconds="0.050" />
+    <FrameSlice enabled="true" probability="0.20" frames="1" />
+    <CookieCutter enabled="true" preset="Square Center" />
+    <Transform enabled="true" scale="0.92" rotationDegrees="0" shakePixels="0" />
+  </Effects>
+</YTPMVPreset>
+

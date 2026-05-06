@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<YTPMVPreset name="Hard Sync">
+  <Timeline trackMode="SingleTrack" visualization="false" />
+  <Mapping randomSeed="9090" randomAmount="0.08" durationWeight="0.60" pitchWeight="0.25" energyWeight="0.15" />
+  <Pitch safeMin="-5" safeMax="5" />
+  <Effects>
+    <Velocity enabled="true" minRate="1.00" maxRate="1.00" />
+    <Stutter enabled="true" probability="0.08" repeats="2" sliceSeconds="0.030" />
+    <FrameSlice enabled="false" probability="0" frames="1" />
+    <CookieCutter enabled="false" preset="" />
+    <Transform enabled="true" scale="1.00" rotationDegrees="0" shakePixels="3" />
+  </Effects>
+</YTPMVPreset>
+

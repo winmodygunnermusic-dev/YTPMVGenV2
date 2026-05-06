@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<YTPMVPreset name="Classic YTPMV">
+  <Timeline trackMode="ByChannel" visualization="false" />
+  <Mapping randomSeed="1234" randomAmount="0.35" durationWeight="0.45" pitchWeight="0.35" energyWeight="0.20" />
+  <Pitch safeMin="-12" safeMax="12" />
+  <Effects>
+    <Velocity enabled="true" minRate="0.75" maxRate="1.35" />
+    <Stutter enabled="true" probability="0.18" repeats="3" sliceSeconds="0.045" />
+    <FrameSlice enabled="true" probability="0.12" frames="2" />
+    <CookieCutter enabled="true" preset="Circle Center" />
+    <Transform enabled="true" scale="1.05" rotationDegrees="0" shakePixels="8" />
+  </Effects>
+</YTPMVPreset>
+
